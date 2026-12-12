@@ -17,6 +17,7 @@ class Bike extends Vehicle {
 }
 
 //  Interface in java
+// before java 8 we can not have the implemented method in interfaces
 interface Payment {
     void pay(double amount);   // automatically public and abstract
 }

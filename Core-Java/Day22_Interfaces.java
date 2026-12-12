@@ -1,8 +1,10 @@
+// Understand the concept interface
+
 interface Animals {
     void eat();
     void sleep();
 }
-// Understand the concept interface
+
 class Dogs implements Animals{
     @Override
     public void eat() {
@@ -15,6 +17,7 @@ class Dogs implements Animals{
     }
 }
 // Can a Class Implement Multiple Interfaces?
+
 interface Flyable {
     void fly();
 }
@@ -41,17 +44,17 @@ interface Example {
     }
 }
 // Default Method
-//interface Example01 {
-//    default void defaultMethod() {
-//        System.out.println("This is a default method.");
-//    }
-//}
-//class Demo implements Example {
-//    public static void main(String[] args) {
-//        Example obj = new Demo();
+interface Example01 {
+    default void defaultMethod() {
+        System.out.println("This is a default method.");
+    }
+}
+class Demo implements Example {
+    public static void main(String[] args) {
+        Example obj = new Demo();
 //        obj.defaultMethod();  // Accessing default method
-//    }
-//}
+    }
+}
 // Interface Inheritance
 interface Animal01 {
     void eat();
@@ -82,8 +85,8 @@ public class Day22_Interfaces {
         D1.fly();
         D1.swim();
         System.out.println();
-        Example.staticMethod();
-        System.out.println();
+//        Example.staticMethod();
+//        System.out.println();
         Mammal M1 = new Human();
         M1.walk();
         M1.eat();
